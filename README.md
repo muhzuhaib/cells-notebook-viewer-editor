@@ -2,7 +2,7 @@
 
 Support, documentation and legal documents for the **Cells** plugin for JetBrains IDEs.
 
-**[Get it on the JetBrains Marketplace](https://plugins.jetbrains.com/)**
+**[Get it on the JetBrains Marketplace](https://plugins.jetbrains.com/plugin/33637-cells--notebook-viewer-and-editor)**
 
 This repository holds documentation, not source code. It exists so that the plugin has a public place
 for bug reports, questions and its legal documents.
